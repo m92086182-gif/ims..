@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>لوحة تحكم الأدمن | IMSSMS</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">IMSSMS | الأدمن</div>
+    <nav class="nav">
+      <a href="/">الرئيسية</a>
+    </nav>
+    <div class="actions">
+      <button id="toggle-dark" title="الوضع الداكن">🌙</button>
+    </div>
+  </header>
+
+  <main class="admin-wrap">
+    <section class="card" id="login-card">
+      <h2>تسجيل دخول الأدمن</h2>
+      <form id="login-form">
+        <div class="row">
+          <label>اليوزر</label>
+          <input id="admin-username" value="" placeholder="اسم المستخدم" />
+        </div>
+        <div class="row">
+          <label>الباسورد</label>
+          <input id="admin-password" type="password" value="" placeholder="كلمة المرور" />
+        </div>
+        <button class="btn primary" type="submit">دخول</button>
+      </form>
+    </section>
+
+    <section class="hidden" id="admin-panel">
+      <div class="toolbar">
+        <button id="logout" class="btn">تسجيل خروج</button>
+      </div>
+
+      <section class="card">
+        <h3>إرسال رسالة جماعية</h3>
+        <form id="broadcast-form">
+          <div class="row">
+            <label>نص الرسالة</label>
+            <textarea id="broadcast-text" rows="3" placeholder="اكتب الرسالة التي ستصل كم إشعار للجميع" style="width:100%;padding:10px;border:1px solid var(--border);border-radius:10px;background:transparent;color:var(--text-color)"></textarea>
+          </div>
+          <button class="btn primary" type="submit">إرسال إشعار</button>
+        </form>
+      </section>
+
+      <section class="card">
+        <h3>إضافة دولة</h3>
+        <form id="country-form">
+          <div class="row">
+            <label>الاسم</label>
+            <input id="c-name" placeholder="مثال: مصر" />
+          </div>
+          <div class="row">
+            <label>الكود (ISO)</label>
+            <input id="c-code" placeholder="مثال: EG" />
+          </div>
+          <div class="row">
+            <label>رينجات (افصل بفواصل)</label>
+            <input id="c-ranges" placeholder="+20 1XX XXX XXXX, +20 10X XXX XXXX" />
+          </div>
+          <button class="btn">إضافة</button>
+        </form>
+      </section>
+
+      <section class="card">
+        <h3>الطلبات</h3>
+        <table class="table">
+          <thead>
+            <tr>
+              <th>الدولة</th>
+              <th>الرينج</th>
+              <th>العدد</th>
+              <th>اليوزر</th>
+              <th>الحالة</th>
+              <th>إجراء</th>
+            </tr>
+          </thead>
+          <tbody id="req-tbody"></tbody>
+        </table>
+      </section>
+    </section>
+  </main>
+
+  <script src="/admin.js"></script>
+</body>
+</html>

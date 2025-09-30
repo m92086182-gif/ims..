@@ -1,0 +1,22 @@
+{
+  "name": "imssms-portal",
+  "version": "1.0.0",
+  "description": "IMSSMS portal with public site and admin dashboard (Arabic UI, dark mode, notifications)",
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "keywords": ["sms", "portal", "admin", "arabic"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.19.2",
+    "express-session": "^1.17.3",
+    "uuid": "^9.0.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.0"
+  }
+}

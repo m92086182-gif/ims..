@@ -1,0 +1,48 @@
+{
+  "countries": [
+    {
+      "id": "id",
+      "name": "إندونيسيا",
+      "code": "ID",
+      "ranges": [
+        "+62 8XX XXX XXXX"
+      ]
+    },
+    {
+      "id": "sn",
+      "name": "السنغال",
+      "code": "SN",
+      "ranges": [
+        "+221 7X XXX XXXX"
+      ]
+    },
+    {
+      "id": "eg",
+      "name": "مصر",
+      "code": "EG",
+      "ranges": [
+        "+20 1XX XXX XXXX"
+      ]
+    }
+  ],
+  "requests": [
+    {
+      "id": "8dd96063-d579-4038-a270-5367c994ef63",
+      "countryCode": "SN",
+      "range": "21",
+      "count": 1,
+      "username": "Layla1",
+      "status": "executed",
+      "createdAt": 1759223559127,
+      "executedAt": 1759223583238
+    }
+  ],
+  "notifications": [
+    {
+      "id": "26dd1c10-7200-4f2d-a7b7-8b6716c46709",
+      "message": "تم تنفيذ طلبك بنجاح",
+      "createdAt": 1759223583239
+    }
+  ],
+  "accounts": []
+}

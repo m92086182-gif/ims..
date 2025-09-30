@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>انيميشنات | IMSSMS</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">IMSSMS</div>
+    <nav class="nav">
+      <a href="/">الرئيسي</a>
+      <a href="/animations.html">انيميشنات</a>
+    </nav>
+    <div class="actions">
+      <button id="toggle-dark" title="الوضع الداكن">🌙</button>
+    </div>
+  </header>
+
+  <section class="ani-hero">
+    <div class="ani-gradient"></div>
+    <div>
+      <h1 class="ani-title">انيميشنات جميلة وتفاعلية</h1>
+      <p class="ani-sub">تأثيرات سلسة، ألوان متحركة، وجزئيات خفيفة لإضافة لمسة احترافية</p>
+    </div>
+  </section>
+
+  <section class="ani-grid">
+    <div class="ani-card">
+      <h3>حواف متحركة</h3>
+      <p>إطار متحرك بتدرج مخروطي يمنح الكرت إحساس ديناميكي.</p>
+      <div class="ani-bubble"></div>
+    </div>
+    <div class="ani-card">
+      <h3>جسيمات (Particles)</h3>
+      <p>لوحة قماشية تتبع حركة المؤشر بخطوط مضيئة.</p>
+      <canvas id="particles" class="ani-canvas"></canvas>
+      <button id="clearParticles" class="ani-btn">مسح</button>
+    </div>
+    <div class="ani-card">
+      <h3>عنصر متحوّل (Morph)</h3>
+      <p>شكل يتغير حدوده بسلاسة لإضفاء حركة عضوية.</p>
+      <div class="blob-wrap"><div class="morph" id="morphBox"></div></div>
+    </div>
+    <div class="ani-card">
+      <h3>مؤثر ظهور</h3>
+      <p id="reveal" style="opacity:0; transform:translateY(20px); transition:all .7s ease">سيظهر هذا النص عند الضغط بالأسفل</p>
+      <button id="revealBtn" class="ani-btn">إظهار</button>
+    </div>
+    <div class="ani-card">
+      <h3>زر بنبض</h3>
+      <p>زر يتفاعل بنبض خفيف عند المرور عليه.</p>
+      <button class="ani-btn" style="animation:pulse 2s infinite">نبض</button>
+    </div>
+    <div class="ani-card">
+      <h3>تحكم بالألوان والسرعة</h3>
+      <div class="ani-controls">
+        <div class="row">
+          <label>لون الحركة 1</label>
+          <input type="color" id="c1" value="#7c3aed" />
+        </div>
+        <div class="row">
+          <label>لون الحركة 2</label>
+          <input type="color" id="c2" value="#06b6d4" />
+        </div>
+        <div class="row">
+          <label>لون الحركة 3</label>
+          <input type="color" id="c3" value="#22c55e" />
+        </div>
+        <div class="row swatch">
+          <label>اللون الرئيسي</label>
+          <input type="color" id="primaryColor" value="#4f86ff" />
+        </div>
+        <div class="row" style="min-width:220px">
+          <label>سرعة الحركة</label>
+          <input type="range" id="speed" min="4" max="20" value="12" />
+        </div>
+      </div>
+    </div>
+    <div class="ani-card tilt" id="tiltCard">
+      <h3>ميل ثلاثي الأبعاد (Tilt)</h3>
+      <p>يميل الكرت حسب موضع المؤشر لإحساس ثلاثي الأبعاد.</p>
+    </div>
+    <div class="ani-card">
+      <h3>قصاصات ورقية (Confetti)</h3>
+      <p>اضغط لإطلاق مؤثر احتفالي جميل.</p>
+      <button class="ani-btn" id="confettiBtn">إطلاق القصاصات</button>
+    </div>
+  </section>
+
+  <footer class="footer">© 2025 IMSSMS</footer>
+  <script src="/animations.js"></script>
+</body>
+</html>
